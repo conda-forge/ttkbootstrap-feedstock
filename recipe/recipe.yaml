@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.2.10"
+  version: "2.2.11"
 
 package:
   name: ttkbootstrap
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/t/ttkbootstrap/ttkbootstrap-${{ version }}.tar.gz
-  sha256: 6ca8342724ea61eb4d2fab54487ecc9ac469df9729eea15d52805f9275a43a96
+  sha256: 06982a9249facf3b57e0be123e0de00ba93a2823505a2c7c8c878a204ccc6565
 
 build:
   number: 0
